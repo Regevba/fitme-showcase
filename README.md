@@ -1,5 +1,7 @@
 # FitMe Engineering Showcase
 
+> **🧊 PROJECT FROZEN (2026-12-08).** The FitMe project is in freeze mode: paid cloud services are shut down, credentials revoked, and scheduled jobs stopped. Nothing in this repo is deployed or running. Full record + restart guide: [FitTracker2 `docs/setup/project-freeze-2026-12-08.md`](https://github.com/Regevba/FitTracker2/blob/main/docs/setup/project-freeze-2026-12-08.md).
+
 > How a solo developer built and measured an AI-orchestrated product management framework across 16 shipped features — from v1.0 to hardware-aware dispatch.
 
 ---
