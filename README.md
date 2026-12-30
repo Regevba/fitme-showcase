@@ -1,16 +1,18 @@
 # FitMe Engineering Showcase
 
+> **Status: closed.** FitMe is a personal learning project by Regev Barak, built with OpenAI Codex and Claude Code from February to October 2026. The app was never released and has no users. In these documents, "shipped" means finished and merged into the code.
+>
 > **🧊 PROJECT FROZEN (2026-12-08).** The FitMe project is in freeze mode: paid cloud services are shut down, credentials revoked, and scheduled jobs stopped. Nothing in this repo is deployed or running. Full record + restart guide: [FitTracker2 `docs/setup/project-freeze-2026-12-08.md`](https://github.com/Regevba/FitTracker2/blob/main/docs/setup/project-freeze-2026-12-08.md).
 
-> How a solo developer built and measured an AI-orchestrated product management framework across 16 shipped features — from v1.0 to hardware-aware dispatch.
+> How one person built and measured an AI-orchestrated product management framework across 16 features — from v1.0 to hardware-aware dispatch.
 
 ---
 
 ## What This Is
 
-FitMe is an iOS fitness app that unifies training, nutrition, recovery, and body composition into a single privacy-first experience. But the interesting part isn't the app — it's **how it was built**.
+FitMe is an unreleased iOS fitness app that unifies training, nutrition, recovery, and body composition into a single privacy-first experience. But the interesting part isn't the app — it's **how it was built**.
 
-Over the course of building FitMe, I developed an AI-assisted product management framework that evolved through 7 major versions. Each version added capabilities — caching, evaluation layers, parallel execution, hardware-aware dispatch — and each was measured against the last. The result is the following dataset: **16 features shipped through the same framework, with honest documentation of both improvements and regressions.**
+Over the course of building FitMe, I developed an AI-assisted product management framework that evolved through 7 major versions. Each version added capabilities — caching, evaluation layers, parallel execution, hardware-aware dispatch — and each was measured against the last. The result is the following dataset: **16 features built through the same framework, with honest documentation of both improvements and regressions.**
 
 This repository contains the curated documentation from that process. No source code — just the thinking, the measurements, and the lessons learned.
 
@@ -20,7 +22,7 @@ This repository contains the curated documentation from that process. No source 
 
 | Metric | Value |
 |---|---|
-| Features shipped | 16 (through the PM framework) |
+| Features built | 16 (through the PM framework) |
 | Framework versions | 7 (v2.0 → v7.0) |
 | Serial velocity improvement | ~5.6x (measured in min/CU) |
 | Parallel throughput | 12.4x vs baseline (4 features in 54 minutes) |
@@ -79,9 +81,9 @@ Most engineering portfolios show finished code. This one shows **the process tha
 
 ## About
 
-Built by **Regev Barak**, iOS developer. FitMe started as a school project and evolved into a framework research platform. Everything documented here is from real shipped work — not hypotheticals or toy examples.
+Built by **Regev Barak** as a personal learning project, to learn how to plan and run product work with AI. It evolved into a framework research platform. Everything documented here was actually built and tested, but the app was never released and has no users.
 
-The AI-assisted development used Claude (Anthropic) across multiple sessions, with the PM framework orchestrating the workflow. The framework itself is the subject of several case studies in this repo.
+The AI-assisted development used OpenAI Codex and Claude Code (Anthropic) across multiple sessions, with the PM framework orchestrating the workflow. The framework itself is the subject of several case studies in this repo.
 
 ---
 
